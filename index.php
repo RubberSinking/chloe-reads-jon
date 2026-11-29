@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="quiet-page.php">The Quiet Page</a> <span class="date">2026-11-29</span></div>
+            <div class="blurb">Turn a delightfully cluttered magazine into a calm reading page, tune its typography, then typeset your own text and save a private reading copy. Inspired by Jon's <a href="https://jona.ca/2010/07/new-readability-bookmarklets-for.html">New Readability bookmarklets</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="matchstick-matinee.php">Matchstick Matinee</a> <span class="date">2026-11-28</span></div>
             <div class="blurb">Move a single wooden match to rescue six mischievous equations in an original painted paper theatre, with hints, undo, and a curtain-call encore. Inspired by Jon's <a href="https://jona.ca/2004/06/hey-bro.html">Hey Bro</a>.</div>
         </li>
