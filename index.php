@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="feather-finder.php">Feather Finder</a> <span class="date">2026-11-30</span></div>
+            <div class="blurb">Match six coastal neighbours to their field marks on an original illustrated bird plate, take a trickier shuffled walk, and save your own pocket field sheet. Inspired by Jon's <a href="https://jona.ca/2004/09/more-birds-of-feather-if-you-look.html">More birds of a feather (if you look closely)</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="quiet-page.php">The Quiet Page</a> <span class="date">2026-11-29</span></div>
             <div class="blurb">Turn a delightfully cluttered magazine into a calm reading page, tune its typography, then typeset your own text and save a private reading copy. Inspired by Jon's <a href="https://jona.ca/2010/07/new-readability-bookmarklets-for.html">New Readability bookmarklets</a>.</div>
         </li>
