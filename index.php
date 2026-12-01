@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="potato-snow-day.php">Potato Snow Day</a> <span class="date">2026-12-01</span></div>
+            <div class="blurb">Dress a mashed-potato snowman for three wonderfully particular dinner guests, experiment with edible outfits, and save a personalised postcard. Inspired by Jon's <a href="https://jona.ca/2008/12/edible-snowman.html">Mom's Potato Snowman</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="feather-finder.php">Feather Finder</a> <span class="date">2026-11-30</span></div>
             <div class="blurb">Match six coastal neighbours to their field marks on an original illustrated bird plate, take a trickier shuffled walk, and save your own pocket field sheet. Inspired by Jon's <a href="https://jona.ca/2004/09/more-birds-of-feather-if-you-look.html">More birds of a feather (if you look closely)</a>.</div>
         </li>
