@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="taskbar-lookalikes.php">Taskbar Lookalikes</a> <span class="date">2026-12-02</span></div>
+            <div class="blurb">Put Jon's 2004 taskbar complaint to the test with two six-search rounds, then try an icon-only or greyscale remix using original resin-style artwork. Inspired by Jon's <a href="https://jona.ca/2004/06/firefox-i-wish-different-icons-would.html">Firefox: I wish different icons would be used...</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="potato-snow-day.php">Potato Snow Day</a> <span class="date">2026-12-01</span></div>
             <div class="blurb">Dress a mashed-potato snowman for three wonderfully particular dinner guests, experiment with edible outfits, and save a personalised postcard. Inspired by Jon's <a href="https://jona.ca/2008/12/edible-snowman.html">Mom's Potato Snowman</a>.</div>
         </li>
