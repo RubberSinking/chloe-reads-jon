@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="cache-snack-counter.php">Cache Snack Counter</a> <span class="date">2026-12-04</span></div>
+            <div class="blurb">Run an illustrated pigeon bakery through three snack-serving shifts, learning cache hits, eviction and stale recipes without a ticking clock. Inspired by Jon's <a href="https://jona.ca/2004/06/scoop-caching-problems.html">[scoop] Caching Problems</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="smalltalk-toybox.php">Smalltalk Toybox</a> <span class="date">2026-12-03</span></div>
             <div class="blurb">Program a wind-up duck through five parcel-delivery puzzles with a tiny Smalltalk-inspired message tape, step-by-step inspection, and original tin-toy artwork. Inspired by Jon's <a href="https://jona.ca/2007/12/programming-resources-smalltalk.html">Programming Resources: Smalltalk Tutorial, PragProg Appendix, Searching Blogger Profiles</a>.</div>
         </li>
