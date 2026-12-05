@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="little-charge-holiday.php">Little Charge Holiday</a> <span class="date">2026-12-05</span></div>
+            <div class="blurb">Take a pocket camera across an original illustrated island in three battery-planning puzzles, balancing charging stops, spare minutes and fictional battery stress. Inspired by Jon's <a href="https://jona.ca/2004/12/how-to-prolong-lithium-based-batteries.html">How to prolong lithium-based batteries</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="cache-snack-counter.php">Cache Snack Counter</a> <span class="date">2026-12-04</span></div>
             <div class="blurb">Run an illustrated pigeon bakery through three snack-serving shifts, learning cache hits, eviction and stale recipes without a ticking clock. Inspired by Jon's <a href="https://jona.ca/2004/06/scoop-caching-problems.html">[scoop] Caching Problems</a>.</div>
         </li>
