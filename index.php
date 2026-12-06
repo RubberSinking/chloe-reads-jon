@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="ordo-colour-quest.php">Sacristy Colour Cases</a> <span class="date">2026-12-06</span></div>
+            <div class="blurb">Choose a vestment from an original illustrated wardrobe to solve ten liturgical colour mysteries, with gentle hints and a few calendar exceptions. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2010/02/need-ordo-for-your-country.html">Need an Ordo for your country?</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="little-charge-holiday.php">Little Charge Holiday</a> <span class="date">2026-12-05</span></div>
             <div class="blurb">Take a pocket camera across an original illustrated island in three battery-planning puzzles, balancing charging stops, spare minutes and fictional battery stress. Inspired by Jon's <a href="https://jona.ca/2004/12/how-to-prolong-lithium-based-batteries.html">How to prolong lithium-based batteries</a>.</div>
         </li>
