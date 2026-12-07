@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="echo-cavern.php">Echo Cavern</a> <span class="date">2026-12-07</span></div>
+            <div class="blurb">Catch sounds in two illustrated recording jars and solve five command-stream puzzles, with step-through traces and a free-play cavern. Inspired by Jon's <a href="https://jona.ca/2009/05/windows-tcclean-alternative-to-command.html">[Windows] TCC/LE: an alternative to Command Prompt</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="ordo-colour-quest.php">Sacristy Colour Cases</a> <span class="date">2026-12-06</span></div>
             <div class="blurb">Choose a vestment from an original illustrated wardrobe to solve ten liturgical colour mysteries, with gentle hints and a few calendar exceptions. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2010/02/need-ordo-for-your-country.html">Need an Ordo for your country?</a>.</div>
         </li>
