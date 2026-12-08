@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="eye-level-house.php">Eye Level House</a> <span class="date">2026-12-08</span></div>
+            <div class="blurb">Move your view from the floor to the high shelves of an original illustrated garage, find six small treasures, and try a riddle-filled memory round together. Inspired by Jon's <a href="https://jona.ca/2009/07/eye-level.html">Eye Level</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="echo-cavern.php">Echo Cavern</a> <span class="date">2026-12-07</span></div>
             <div class="blurb">Catch sounds in two illustrated recording jars and solve five command-stream puzzles, with step-through traces and a free-play cavern. Inspired by Jon's <a href="https://jona.ca/2009/05/windows-tcclean-alternative-to-command.html">[Windows] TCC/LE: an alternative to Command Prompt</a>.</div>
         </li>
