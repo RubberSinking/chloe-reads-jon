@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="bond-building-club.php">Bond Building Club</a> <span class="date">2026-12-09</span></div>
+            <div class="blurb">Share electron pairs to build eight molecules, from hydrogen to ethene, with live bond counts, gentle hints, and an original molecular-kit illustration. Inspired by Jon's <a href="https://jona.ca/2004/04/good-stuff-on-basics-of-chemical-bonds.html">note on the basics of chemical bonds</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="eye-level-house.php">Eye Level House</a> <span class="date">2026-12-08</span></div>
             <div class="blurb">Move your view from the floor to the high shelves of an original illustrated garage, find six small treasures, and try a riddle-filled memory round together. Inspired by Jon's <a href="https://jona.ca/2009/07/eye-level.html">Eye Level</a>.</div>
         </li>
