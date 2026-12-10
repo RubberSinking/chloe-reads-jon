@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="robot-rental-desk.php">Robot Rental Desk</a> <span class="date">2026-12-10</span></div>
+            <div class="blurb">Run an illustrated toy-robot fleet through six HTTP request jobs, then experiment with your own requests and JSON or XML responses. Inspired by Jon's <a href="https://jona.ca/2007/05/what-is-rest-1-line-answer.html">What is REST? A 1-line answer.</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="bond-building-club.php">Bond Building Club</a> <span class="date">2026-12-09</span></div>
             <div class="blurb">Share electron pairs to build eight molecules, from hydrogen to ethene, with live bond counts, gentle hints, and an original molecular-kit illustration. Inspired by Jon's <a href="https://jona.ca/2004/04/good-stuff-on-basics-of-chemical-bonds.html">note on the basics of chemical bonds</a>.</div>
         </li>
