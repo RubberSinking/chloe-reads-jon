@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="pocket-epochs.php">Pocket Epochs</a> <span class="date">2026-12-11</span></div>
+            <div class="blurb">Arrange 18 historical milestones in three little museum exhibitions, inspect an original illustrated cabinet, and print a pocket study card. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2011/06/world-history-on-index-card.html">World History on an Index Card</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="robot-rental-desk.php">Robot Rental Desk</a> <span class="date">2026-12-10</span></div>
             <div class="blurb">Run an illustrated toy-robot fleet through six HTTP request jobs, then experiment with your own requests and JSON or XML responses. Inspired by Jon's <a href="https://jona.ca/2007/05/what-is-rest-1-line-answer.html">What is REST? A 1-line answer.</a>.</div>
         </li>
