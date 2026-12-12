@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="touch-tone-detective.php">Touch-Tone Detective</a> <span class="date">2026-12-12</span></div>
+            <div class="blurb">Decode three fictional telephone calls from their two-note fingerprints, explore a playable keypad, and compare clean tones with an echo. Inspired by Jon's <a href="https://jona.ca/2005/01/issues-using-audioblogger-to-do.html">Issues using AudioBlogger to do SkypeCasting</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="pocket-epochs.php">Pocket Epochs</a> <span class="date">2026-12-11</span></div>
             <div class="blurb">Arrange 18 historical milestones in three little museum exhibitions, inspect an original illustrated cabinet, and print a pocket study card. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2011/06/world-history-on-index-card.html">World History on an Index Card</a>.</div>
         </li>
