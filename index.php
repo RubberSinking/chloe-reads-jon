@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="postbox-disk.php">Postbox Disk</a> <span class="date">2026-12-13</span></div>
+            <div class="blurb">Recover three tiny pixel pictures from email-sized fragments, spot stale revisions and impostor attachments, and save your restored files. Inspired by Jon's <a href="https://jona.ca/2004/08/gmailfs-gmail-filesystem.html">GmailFS - Gmail Filesystem</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="touch-tone-detective.php">Touch-Tone Detective</a> <span class="date">2026-12-12</span></div>
             <div class="blurb">Decode three fictional telephone calls from their two-note fingerprints, explore a playable keypad, and compare clean tones with an echo. Inspired by Jon's <a href="https://jona.ca/2005/01/issues-using-audioblogger-to-do.html">Issues using AudioBlogger to do SkypeCasting</a>.</div>
         </li>
