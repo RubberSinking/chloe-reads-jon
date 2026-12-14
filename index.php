@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="rubber-duck-rescue.php">Rubber Duck Rescue</a> <span class="date">2026-12-14</span></div>
+            <div class="blurb">Follow a trail of hyperlinks through a seaside village, trade for a lighthouse key, outwit a biscuit-demanding gull, and bring a stranded duck home with a coastal postcard keepsake. Inspired by Jon's <a href="https://jona.ca/2009/06/links-text-mode-web-browser.html">The &quot;Links&quot; text-mode web browser</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="postbox-disk.php">Postbox Disk</a> <span class="date">2026-12-13</span></div>
             <div class="blurb">Recover three tiny pixel pictures from email-sized fragments, spot stale revisions and impostor attachments, and save your restored files. Inspired by Jon's <a href="https://jona.ca/2004/08/gmailfs-gmail-filesystem.html">GmailFS - Gmail Filesystem</a>.</div>
         </li>
