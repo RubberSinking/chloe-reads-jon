@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="citation-customs.php">Citation Customs</a> <span class="date">2026-12-15</span></div>
+            <div class="blurb">Clear five travelling books for take-off by repairing their APA 7 reference boarding passes, then save a corrected manifest and an original illustrated departure lounge. Inspired by Jon's <a href="https://jona.ca/2015/04/apa-style-validator.html">APA Style Validator</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="rubber-duck-rescue.php">Rubber Duck Rescue</a> <span class="date">2026-12-14</span></div>
             <div class="blurb">Follow a trail of hyperlinks through a seaside village, trade for a lighthouse key, outwit a biscuit-demanding gull, and bring a stranded duck home with a coastal postcard keepsake. Inspired by Jon's <a href="https://jona.ca/2009/06/links-text-mode-web-browser.html">The &quot;Links&quot; text-mode web browser</a>.</div>
         </li>
