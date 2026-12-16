@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="ordinary-clue.php">The Ordinary Clue</a> <span class="date">2026-12-16</span></div>
+            <div class="blurb">Solve three gentle village mysteries by pinning the two facts that explain each odd incident, then print your detective's field notebook. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2008/10/g-k-chestertons-works-available-for.html">G. K. Chesterton's Works, available for download</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="citation-customs.php">Citation Customs</a> <span class="date">2026-12-15</span></div>
             <div class="blurb">Clear five travelling books for take-off by repairing their APA 7 reference boarding passes, then save a corrected manifest and an original illustrated departure lounge. Inspired by Jon's <a href="https://jona.ca/2015/04/apa-style-validator.html">APA Style Validator</a>.</div>
         </li>
