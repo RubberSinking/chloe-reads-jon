@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="cascade-costume.php">Cascade Costume Club</a> <span class="date">2026-12-17</span></div>
+            <div class="blurb">Direct six duck-sized CSS mysteries, predict which colour rule wins, and peel the stylesheet back to see the browser's real cascade. Inspired by Jon's <a href="https://jona.ca/2006/03/css-aha-moments.html">CSS Aha! Moments</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="ordinary-clue.php">The Ordinary Clue</a> <span class="date">2026-12-16</span></div>
             <div class="blurb">Solve three gentle village mysteries by pinning the two facts that explain each odd incident, then print your detective's field notebook. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2008/10/g-k-chestertons-works-available-for.html">G. K. Chesterton's Works, available for download</a>.</div>
         </li>
