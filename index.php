@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="snap-fit-workbench.php">Snap-Fit Workbench</a> <span class="date">2026-12-18</span></div>
+            <div class="blurb">Squeeze, seat, and release four rubber plugs in a moving cutaway. Inspired by Jon's <a href="https://jona.ca/2011/10/how-to-close-flap-on-otterbox-iphone.html">How to close the flap on an OtterBox iPhone case</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="cascade-costume.php">Cascade Costume Club</a> <span class="date">2026-12-17</span></div>
             <div class="blurb">Direct six duck-sized CSS mysteries, predict which colour rule wins, and peel the stylesheet back to see the browser's real cascade. Inspired by Jon's <a href="https://jona.ca/2006/03/css-aha-moments.html">CSS Aha! Moments</a>.</div>
         </li>
