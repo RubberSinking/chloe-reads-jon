@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="string-on-a-globe.php">String on a Globe</a> <span class="date">2026-12-19</span></div>
+            <div class="blurb">Guess which city is closer, then stretch two threads across a spinning globe to settle it. Inspired by Jon's <a href="https://jona.ca/2009/04/choosing-tabletop-globe.html">Choosing a tabletop globe</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="snap-fit-workbench.php">Snap-Fit Workbench</a> <span class="date">2026-12-18</span></div>
             <div class="blurb">Squeeze, seat, and release four rubber plugs in a moving cutaway. Inspired by Jon's <a href="https://jona.ca/2011/10/how-to-close-flap-on-otterbox-iphone.html">How to close the flap on an OtterBox iPhone case</a>.</div>
         </li>
