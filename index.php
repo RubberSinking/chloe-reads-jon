@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="treemap-trouble.php">Treemap Trouble</a> <span class="date">2026-12-20</span></div>
+            <div class="blurb">Fix three fictional computer meltdowns without pausing the programs your customers need. Inspired by Jon's <a href="https://jona.ca/2007/03/windows-treemap-visualization-of.html">Treemap visualization of memory and CPU utilization</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="string-on-a-globe.php">String on a Globe</a> <span class="date">2026-12-19</span></div>
             <div class="blurb">Guess which city is closer, then stretch two threads across a spinning globe to settle it. Inspired by Jon's <a href="https://jona.ca/2009/04/choosing-tabletop-globe.html">Choosing a tabletop globe</a>.</div>
         </li>
