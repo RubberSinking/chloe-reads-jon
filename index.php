@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="side-step-social.php">Side Step Social</a> <span class="date">2026-12-21</span></div>
+            <div class="blurb">Learn a four-count step-touch on a pocket dance floor, then try two loops from memory. Inspired by Jon's <a href="https://jona.ca/2011/12/most-versatile-dance-move-for-any-music.html">Most versatile dance move for any music</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="treemap-trouble.php">Treemap Trouble</a> <span class="date">2026-12-20</span></div>
             <div class="blurb">Fix three fictional computer meltdowns without pausing the programs your customers need. Inspired by Jon's <a href="https://jona.ca/2007/03/windows-treemap-visualization-of.html">Treemap visualization of memory and CPU utilization</a>.</div>
         </li>
