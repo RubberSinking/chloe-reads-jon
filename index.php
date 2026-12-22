@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="ridge-radio.php">Ridge Radio</a> <span class="date">2026-12-22</span></div>
+            <div class="blurb">Run a pair of fire lookouts on one walkie-talkie channel: find a quiet gap for every message and play back the exchange. Inspired by Jon's <a href="https://jona.ca/2004/06/gift-for-ji-hwan.html">Gift for Ji-Hwan</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="side-step-social.php">Side Step Social</a> <span class="date">2026-12-21</span></div>
             <div class="blurb">Learn a four-count step-touch on a pocket dance floor, then try two loops from memory. Inspired by Jon's <a href="https://jona.ca/2011/12/most-versatile-dance-move-for-any-music.html">Most versatile dance move for any music</a>.</div>
         </li>
