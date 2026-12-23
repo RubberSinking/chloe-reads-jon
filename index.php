@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="ferrykeepers-exception.php">The Ferrykeeper’s Exception</a> <span class="date">2026-12-23</span></div>
+            <div class="blurb">Take a shift at a little ferry landing and make three calls about when to follow a rule, ask for permission, or act before it’s too late. Inspired by Jon's <a href="https://jona.ca/2010/11/whether-someone-subject-to-law-can-act.html">Whether someone subject to the law can act outside the letter of the law</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="ridge-radio.php">Ridge Radio</a> <span class="date">2026-12-22</span></div>
             <div class="blurb">Run a pair of fire lookouts on one walkie-talkie channel: find a quiet gap for every message and play back the exchange. Inspired by Jon's <a href="https://jona.ca/2004/06/gift-for-ji-hwan.html">Gift for Ji-Hwan</a>.</div>
         </li>
