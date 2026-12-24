@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="voice-auditions.php">Voice Auditions</a> <span class="date">2026-12-24</span></div>
+            <div class="blurb">Can you sound like a ghost with the hiccups? Take turns performing ridiculous lines and guessing each other’s secret parts. Inspired by Jon's <a href="https://jona.ca/2022/06/grug-brained-developer-in-yoda-voice.html">“Grug Brained Developer” in a Yoda voice</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="ferrykeepers-exception.php">The Ferrykeeper’s Exception</a> <span class="date">2026-12-23</span></div>
             <div class="blurb">Take a shift at a little ferry landing and make three calls about when to follow a rule, ask for permission, or act before it’s too late. Inspired by Jon's <a href="https://jona.ca/2010/11/whether-someone-subject-to-law-can-act.html">Whether someone subject to the law can act outside the letter of the law</a>.</div>
         </li>
