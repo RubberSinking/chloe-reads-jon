@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="longbourn-supper.php">Supper at Longbourn</a> <span class="date">2026-12-25</span></div>
+            <div class="blurb">Swap place cards at three Bennet family dinners. How far from Mr Collins can you get Mr Bennet? Inspired by Jon's <a href="https://jona.ca/2011/05/pride-and-prejudice-third-reading.html">Pride and Prejudice: A Third Reading</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="voice-auditions.php">Voice Auditions</a> <span class="date">2026-12-24</span></div>
             <div class="blurb">Can you sound like a ghost with the hiccups? Take turns performing ridiculous lines and guessing each other’s secret parts. Inspired by Jon's <a href="https://jona.ca/2022/06/grug-brained-developer-in-yoda-voice.html">“Grug Brained Developer” in a Yoda voice</a>.</div>
         </li>
