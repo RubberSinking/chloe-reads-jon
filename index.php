@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="monkey-motors.php">Monkey Motors</a> <span class="date">2026-12-26</span></div>
+            <div class="blurb">Launch a karate monkey in a muscle car. Tune the ramp and speed to land three jumps in as few tries as possible. Inspired by Jon's <a href="https://jona.ca/2004/05/karate-monkey-death-car.html">Karate Monkey Death Car</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="longbourn-supper.php">Supper at Longbourn</a> <span class="date">2026-12-25</span></div>
             <div class="blurb">Swap place cards at three Bennet family dinners. How far from Mr Collins can you get Mr Bennet? Inspired by Jon's <a href="https://jona.ca/2011/05/pride-and-prejudice-third-reading.html">Pride and Prejudice: A Third Reading</a>.</div>
         </li>
