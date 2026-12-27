@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="forum-market.php">Market Day in Rome</a> <span class="date">2026-12-27</span></div>
+            <div class="blurb">Fill a basket from a Latin shopping list, then try the shuffled stall without clues. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2009/12/latin-vocabulary-list.html">Latin vocabulary list</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="monkey-motors.php">Monkey Motors</a> <span class="date">2026-12-26</span></div>
             <div class="blurb">Launch a karate monkey in a muscle car. Tune the ramp and speed to land three jumps in as few tries as possible. Inspired by Jon's <a href="https://jona.ca/2004/05/karate-monkey-death-car.html">Karate Monkey Death Car</a>.</div>
         </li>
