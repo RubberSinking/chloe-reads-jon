@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="platform-five.php">Platform Five</a> <span class="date">2026-12-28</span></div>
+            <div class="blurb">Listen to the dispatcher and swap railcars to get three trains out of the yard in seven moves. Inspired by Jon's <a href="https://jona.ca/2011/02/kindle-text-to-speech.html">Kindle Text-to-Speech</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="forum-market.php">Market Day in Rome</a> <span class="date">2026-12-27</span></div>
             <div class="blurb">Fill a basket from a Latin shopping list, then try the shuffled stall without clues. Inspired by Jon's <a href="https://cooltoolsforcatholics.blogspot.com/2009/12/latin-vocabulary-list.html">Latin vocabulary list</a>.</div>
         </li>
