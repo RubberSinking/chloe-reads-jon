@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="saturday-snips.php">Saturday Snips</a> <span class="date">2026-12-29</span></div>
+            <div class="blurb">Swap haircut appointments at Jimmy’s until every clue fits and the barber can take Sunday off. Inspired by Jon's <a href="https://jona.ca/2005/03/barber-shop-closed-on-sunday.html">Barber shop closed on Sunday</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="platform-five.php">Platform Five</a> <span class="date">2026-12-28</span></div>
             <div class="blurb">Listen to the dispatcher and swap railcars to get three trains out of the yard in seven moves. Inspired by Jon's <a href="https://jona.ca/2011/02/kindle-text-to-speech.html">Kindle Text-to-Speech</a>.</div>
         </li>
