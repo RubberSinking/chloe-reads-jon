@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="codename-press.php">Codename Press</a> <span class="date">2026-12-30</span></div>
+            <div class="blurb">Roll a software codename, pick a mascot and save your own illustrated floppy disk box cover. Inspired by Jon's <a href="https://jona.ca/2006/03/random-software-codename-generator.html">Random software codename generator</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="saturday-snips.php">Saturday Snips</a> <span class="date">2026-12-29</span></div>
             <div class="blurb">Swap haircut appointments at Jimmy’s until every clue fits and the barber can take Sunday off. Inspired by Jon's <a href="https://jona.ca/2005/03/barber-shop-closed-on-sunday.html">Barber shop closed on Sunday</a>.</div>
         </li>
