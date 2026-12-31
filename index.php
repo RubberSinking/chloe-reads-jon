@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="prop-patrol.php">Prop Patrol</a> <span class="date">2026-12-31</span></div>
+            <div class="blurb">Six movie sets, six props that arrived a little too early. Can you catch them all before the director calls action? Inspired by Jon's <a href="https://jona.ca/2011/07/history-in-movies.html">History in the Movies</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="codename-press.php">Codename Press</a> <span class="date">2026-12-30</span></div>
             <div class="blurb">Roll a software codename, pick a mascot and save your own illustrated floppy disk box cover. Inspired by Jon's <a href="https://jona.ca/2006/03/random-software-codename-generator.html">Random software codename generator</a>.</div>
         </li>
