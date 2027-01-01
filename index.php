@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="stop-the-earth.php">Stop the Earth!</a> <span class="date">2027-01-01</span></div>
+            <div class="blurb">Stop the world just long enough to deliver a flying bowler hat to the right address. Inspired by Jon's <a href="https://jona.ca/2005/02/h-g-wells.html">H. G. Wells</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="prop-patrol.php">Prop Patrol</a> <span class="date">2026-12-31</span></div>
             <div class="blurb">Six movie sets, six props that arrived a little too early. Can you catch them all before the director calls action? Inspired by Jon's <a href="https://jona.ca/2011/07/history-in-movies.html">History in the Movies</a>.</div>
         </li>
