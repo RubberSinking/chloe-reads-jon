@@ -101,6 +101,10 @@
      <hr class="divider">
      <ul id="entries">
         <li>
+            <div class="entry-title"><a href="type-derby.php">Type Derby</a> <span class="date">2027-01-02</span></div>
+            <div class="blurb">Name a hill climb, pit six fonts against each other in five heats, then save the winning race poster. Inspired by Jon's <a href="https://jona.ca/2007/08/w00t-i-have-6-good-fonts.html">W00t! I have 6 good fonts</a>.</div>
+        </li>
+        <li>
             <div class="entry-title"><a href="stop-the-earth.php">Stop the Earth!</a> <span class="date">2027-01-01</span></div>
             <div class="blurb">Stop the world just long enough to deliver a flying bowler hat to the right address. Inspired by Jon's <a href="https://jona.ca/2005/02/h-g-wells.html">H. G. Wells</a>.</div>
         </li>
